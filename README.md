@@ -1,16 +1,75 @@
-## Hi there 👋
+# 👋 Hi, I'm Serhat
 
-<!--
-**Serhatt2/Serhatt2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Computer engineer
+📍 Based in Turkey  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+- 💻 I build projects at the intersection of **Artificial Intelligence, IoT, and Software Engineering**
+- 🔧 Currently working on **sensor-based systems, MQTT communication, and real-time dashboards**
+- 📱 Developing mobile apps with **Flutter & Firebase**
+- 🌱 Interested in **disaster engineering, smart agriculture, and data-driven systems**
+- 🎯 Goal: Building impactful tech products that solve real-world problems
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- C / C++
+- Python
+- Dart
+- Java
+
+**Frameworks & Tools**
+- Flutter
+- Firebase
+- Arduino / ESP32
+- MQTT (HiveMQ)
+- REST APIs
+
+**Other Skills**
+- Data Visualization
+- Machine Learning Basics
+- Backend Integration
+- Real-time Systems
+
+---
+
+## 🚀 Projects
+
+### 🔹 Smart Agriculture System
+- Monitoring **pH, moisture, and nitrogen levels**
+- Real-time data tracking with sensors
+- Dashboard + analytics
+
+### 🔹 AI for Disaster Management
+- Early warning systems
+- Data analysis for risk prediction
+- Post-disaster logistics optimization
+
+### 🔹 AwareList App
+- Product tracking system
+- Community-based interaction
+- Firebase-powered backend
+
+---
+
+## 📊 GitHub Stats
+
+![Serhat's GitHub stats](https://github-readme-stats.vercel.app/api?username=Serhatt2&show_icons=true)
+
+---
+
+## 📫 Contact Me
+
+- 📧 Email: Serhatnesra@gmail.com  
+- 💼 LinkedIn:www.linkedin.com/in/serhat-aydın-00759b230
+
+---
+
+## ⚡ Fun Fact
+
+> I enjoy turning real-world problems into scalable tech solutions.
